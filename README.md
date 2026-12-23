@@ -9,8 +9,9 @@ Then I moved into product: ads, pricing and AI agents. QA taught me to ask "how 
 
 ## Projects
 
-| Project | Question | Result |
+| Type | Project | What it does |
 | --- | --- | --- |
+| Tool | [Voice notes to text](https://github.com/bluedogseyes/drafts) | Turns a folder of voice notes into Markdown. Runs on your computer with Whisper |
 
 ## Product work
 
