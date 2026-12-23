@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Olga
+I'm a Senior Product Manager in Austin, TX. I make complex AI and ML products work in production, and I use experiments and evals to prove it.
 
-<!--
-**bluedogseyes/bluedogseyes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I started as a C++ developer, then led a team of 14 QA and DevOps engineers. 
 
-Here are some ideas to get you started:
+Then I moved into product: ads, pricing and AI agents. QA taught me to ask "how do we know it works?" first. I still start there.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/bluedogseyes/) · [Email](mailto:olga.smirnova.pro@gmail.com)
+
+## Projects
+
+| Project | Question | Result |
+| --- | --- | --- |
+
+## Product work
+
+*Private work, no public code.*
+
+- **AI agents, Outrizz:** cut LLM costs 4x with no quality loss, using evals. Raised intent accuracy from ~80% to ~97% on a 108-example test set.
+- **Pricing, Yandex.Eats:** grew GMV by 12% with Bayesian pricing and personalized offers.
+- **Ads, Yandex.Ads:** recovered 2.5% of total ad revenue after cookie limits, proven in a holdback experiment.
+
+## Also
+
+- U.S. patent: personalized browser privacy settings (US12289319B2)
+- AI Hackathon winner, 2025
+- I teach beginners JavaScript at Coding4All, Austin Public Library
+- Now studying: AI Agents for Business Applications, McCombs School of Business
