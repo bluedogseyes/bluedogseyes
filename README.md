@@ -11,7 +11,8 @@ Then I moved into product: ads, pricing and AI agents. QA taught me to ask "how 
 
 | Type | Project | What it does |
 | --- | --- | --- |
-| Tool | [Voice notes to text](https://github.com/bluedogseyes/drafts) | Turns a folder of voice notes into Markdown. Runs on your computer with Whisper |
+| Tool | [Voice notes to text](https://github.com/bluedogseyes/voice-notes-to-text) | Turns a folder of voice notes into Markdown. Runs on your computer with Whisper |
+| Tool | [PM skills for Claude and Cursor](https://github.com/bluedogseyes/pm-skills) | Skills for an AI agent: tailor a resume, research a job, release a mobile app |
 
 ## Product work
 
